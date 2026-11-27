@@ -1,0 +1,6 @@
+{
+  "name": "ATAS Flow",
+  "description": "Indian market order flow and volume profile workstation powered by FYERS API v3.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
